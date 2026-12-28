@@ -12,8 +12,8 @@ An Arduino with a DHT11 sensor measures the temperature. A Python program saves 
 3. You need Python 3 and pyserial. Set your port in `monitor.py`, then run: `python monitor.py`
 
 ## What I learned
--How to read a sensor with Arduino
-How to send data to python over USB and save it
+- How to read a sensor with Arduino
+- How to send data to python over USB and save it
 
 ## Example gragh
 <img width="1500" height="750" alt="temperatureChart" src="https://github.com/user-attachments/assets/f72f2a40-1f1f-44c2-9e3a-a92e3e85fe83" />
